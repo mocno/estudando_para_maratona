@@ -21,7 +21,7 @@ Dia 23/11 - 16h00 até 22h00 - Problema 2283A, [[Problemas de teoria dos número
 Dia 24/11 - 7h00 até 12h00 - [[Problemas de Geometria Computacional]], [[Problemas com Strings]] e problemas 2275A, 1806A e o 1199B.  
 Dia 24/11 - 16h30 até 18h00 - [[Problemas com Strings]].  
 Dia 24/11 - 20h00 até 23h00 - [[Problemas com Strings]].  
-Dia 25/11 - 8h00 até 12h00 - [[Problemas com Strings]] e [[Problemas com Árvores de Segmento]] e Problema 2290B.  
+Dia 25/11 - 8h00 até 12h00 - [[Problemas com Strings]] e [[Problemas do Algoritmo de linha de varredura]] e Problema 2290B.  
 Dia 25/11 - 14h00 até 16h30 - Problema 2290B e [[Problemas de Combinatória]].  
 Dia 26/11 - 7h00 até 12h00 - [[Problemas de Combinatória]], [[Problemas com Strings]] (Algoritmo Z),  li os tópicos de algoritmos de complexidade raiz quadrada e Algoritmo de Mo (mas não achei interessante de escreve-los) e [[Problemas com Árvores de Segmento]] e problema 2290F.  
 Dia 26/11 - 14h00 até 17h00 - Problema 750A e 844B.  
