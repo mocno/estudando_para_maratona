@@ -1,0 +1,222 @@
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[in]{fullpage}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{float}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+\usepackage[round, numbers]{natbib}
+\setcitestyle{aysep={,}}
+\setlength{\bibhang}{0pt}
+
+\usepackage[%
+  plainpages=false,
+  pdfpagelabels,
+  colorlinks,
+  citecolor=black,
+  linkcolor=black,
+  urlcolor=black,
+  filecolor=black,
+  bookmarksopen=false
+]{hyperref}
+\usepackage[all]{hypcap}
+
+\newcommand{\cf}[2]{\href{https://codeforces.com/contest/#1/problem/#2}{#1#2}}
+\newcommand{\cfcontest}[1]{\href{https://codeforces.com/contest/#1}{#1}}
+
+\title{Relatório final -- MAC0214\\[0.3em]
+  \large Estudo de programação competitiva}
+\author{Gustavo de Sousa Correa -- NUSP: 14614460}
+\date{29 de novembro de 2026}
+
+\begin{document}
+\maketitle
+
+\section{Resumo}
+
+Esse projeto teve como objetivo organizar estudos focados em programação competitiva.
+Para isso, selecionei temas comuns em competições, para cada tema, estudei a teoria a partir de livros e outros materiais, escrevi um pequeno texto para fixar o que foi lido e busquei por problemas relacionados consolidando o que estudei.
+Além disso, fazia problemas sem tema predefinido, como em \textit{contests}, para melhorar a prática em competições desse tipo.
+Ao fim, escrevi um total de 14 pequenos textos e resolvi diversos problemas de competições, todos disponíveis em um repositório público.
+Observei uma melhora clara na capacidade de reconhecer padrões e resolver problemas em competições.
+
+\section{Introdução}
+
+A programação competitiva consiste em resolver problemas usando computação em um curto espaço de tempo de forma eficiente e correta, misturando o conhecimento técnico para resolver problemas e a dinâmica de competições esportivas.
+
+Este projeto, realizado para a disciplina MAC0214 -- Atividade Curricular em Cultura e
+Extensão, teve como objetivo organizar um estudo focado em programação competitiva. Ao fim do
+semestre, esperava ampliar significativamente meu repertório de técnicas para resolver problemas em competições.
+
+\section{Materiais e métodos}
+
+Para selecionar os temas de estudo, usei como referência o livro \textit{Competitive Programmer's Handbook} \citep{laaksonen2018}. Cada capítulo do livro apresenta um tema, com explicação teórica, implementação em código e exemplos de aplicação, o que o torna um bom ponto de partida para quem tem pouco repertório em programação competitiva.
+
+Dentre os temas abordados por \citet{laaksonen2018}, selecionei 14 temas que considerei mais
+importantes e organizei um cronograma (Tabela \ref{tab:cronograma-planejado}) para estudá-los (Tabela~\ref{tab:cronograma-planejado}).
+Para o estudo cada um desses temas, será feito: a leitura do capítulo correspondente em \citet{laaksonen2018} e de textos complementares, como o livro \textit{Introduction to Algorithms} \citep{clrs2022};
+escrita de um resumo sobre o tema;
+e a resolução de problemas do site Codeforces \citep{codeforces} relacionados.
+
+Além dos estudos específicos, também será feito a resolução de problemas gerais, sem tema predefinido, para aprimorar a prática na resolução de problemas de programação competitiva.
+Os resumos e as resoluções desses problemas serão publicados em um repositório público \citep{correa2026}. 
+
+% O tempo foi estipulado pelo tempo esperado em cada tema.
+
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{l X r}
+        \toprule
+        \textbf{Mês} & \textbf{Tópico de Estudo} & \textbf{Tempo} \\
+        \midrule
+
+        \textbf{Agosto} & Introdução à análise de complexidade de tempo em maratonas. & 3h \\
+        \midrule
+        \textbf{Setembro} & Introdução às estruturas de dados comuns em maratonas. & 3h \\
+        & Força bruta: \textit{backtracking}, permutações, subconjuntos, etc. & 4h \\
+        & Algoritmos gulosos: escalonamento, minimização de somas etc. & 4h \\
+        & Programação dinâmica: problema das moedas, maior subsequência crescente, etc. & 5h \\
+        & Manipulação de \textit{bits}. & 3h \\
+        & Estudos práticos. & 15h \\
+        \midrule
+        \textbf{Outubro} & Teoria dos números: aritmética modular, primos, divisores. & 4h \\
+        & Grafos: BFS, DFS, caminhos mínimos, ciclos etc. & 6h \\
+        & Geometria computacional. & 4h \\
+        & \textit{Strings}: \textit{trie}, \textit{hashing}, algoritmo Z. & 6h \\
+        & Estudos práticos. & 10h \\
+        \midrule
+        \textbf{Novembro} & Árvores de segmentos. & 3h \\
+        & Algoritmo de linha de varredura. & 4h \\
+        & Aprofundamento em Grafos: emparelhamentos, fluxos, etc. & 5h \\
+        & Combinatória. & 6h \\
+        & Tópicos adicionais: probabilidade, matrizes, algoritmo de Mo. & 5h \\
+        & Estudos práticos. & 10h \\
+        \midrule
+
+        \multicolumn{2}{r}{\textbf{Total de Horas}} & \textbf{100h} \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Cronograma do planejamento dos estudos para Maratonas de Programação.}
+    \label{tab:cronograma-planejado}
+\end{table}
+
+\section{Resultados e a discussão}
+
+As atividades registradas totalizaram 103h30, distribuídas em 24 seções de estudo (Tabela~\ref{tab:registro}).
+Ao longo do projeto, foram escritos 14 textos curtos sobre os temas selecionados, totalizando cerca de 7500 palavras. Além disso, diversos problemas foram resolvidos sobre cada tema.
+Os textos e alguns dos problemas realizados estão no repositório do Github \citep{correa2026}.
+
+As atividades realizadas estão descritas na tabela~\ref{tab:registro}. Todos os problemas e os \textit{contests} realizados podem ser encontrados no site Codeforces (\url{https://codeforces.com}).
+O cronograma inicial precisou ser bastante alterado. Embora o planejamento previsse
+o início das atividades em agosto, as demandas das demais disciplinas da graduação
+fizeram com que o estudo se concentrasse entre 25 de outubro e 28 de novembro.
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{l l X}
+    \toprule
+    \textbf{Dia} & \textbf{Duração} & \textbf{Atividade} \\
+    \midrule
+
+    \multicolumn{3}{l}{\textbf{Outubro}} \\
+    \addlinespace
+    25 & 4h & Estudo introdutório de análise de complexidade de tempo. \\
+    25 & 2h30 & Problemas 492B, 318A e 122A. \\
+    27 & 2h & Problema 2227E. \\
+    28 & 3h30 & Problema 1A e estudo introdutório de estruturas de dados. \\
+    29 & 30min & Problema 4A. \\
+    \addlinespace
+
+    \midrule
+    \multicolumn{3}{l}{\textbf{Novembro}} \\
+    \addlinespace
+    08 & 5h & Estudo para problemas de força bruta e problema 2266E. \\
+    09 & 4h & Problemas 2266E e 2229A. \\
+    13 & 5h & Estudo para problemas gulosos e problemas 2268A e 2276A. \\
+    14 & 4h & Estudo para problemas gulosos e problemas de programação dinâmica. \\
+    17 & 3h & Problema 1934B e estudo para problemas com manipulação de \textit{bits}. \\
+    18 & 4h30 & Estudo para problemas com manipulação de \textit{bits}. \\
+    19 & 3h & Problema 2283C e estudo para problemas com manipulação de \textit{bits} e problemas de teoria de jogos. \\
+    20 & 2h30 & Problemas 2283C e 2273A. \\
+    21 & 4h & Estudo para problemas de teoria dos números. \\
+    22 & 1h30 & Estudo para problemas de teoria dos números. \\
+    23 & 8h30 & Problemas 2283A e 2283C e estudo para problemas de teoria dos números, problemas em grafos (introdução) e problemas de geometria computacional. \\
+    24 & 5h & Problemas 2275A, 1806A e o 1199B e estudo para problemas de geometria computacional e problemas com \textit{strings}. \\
+    24 & 4h30 & Estudo para problemas com strings. \\
+    25 & 6h30 & Problema 2290B e estudo para problemas de combinatória, para problemas com strings e para o algoritmo de linha de varredura. \\
+    26 & 8h & Problema 750A, 844B e 2290F e estudo para problemas de combinatória, para problemas com strings (Algoritmo Z), estudo de algoritmos de complexidade raiz quadrada e algoritmo de Mo (sem texto, apenas leitura) e para problemas com árvores de segmento. \\
+    26 & 4h & Problemas 2290A, 2285A, 118A, 466A e 1520D. \\
+    27 & 5h & Problemas 4C (Árvore Trie), 2284A1, 2290D, 2289F e 200B. \\
+    28 & 7h30 & Contest 2292: problemas A, B, C, D e pequeno estudo para problemas de teoria de jogos (motivado pelo problema 2292D) e para problemas em grafos. \\
+    28 & 5h30 & Problemas 363B, 2292D, 2292E, 2290C, 71A, 2289A, 2289B, 2289C e 2289D. \\
+    \midrule
+    \textbf{Total} & \textbf{103h30} & \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Registro de Estudos e Resolução de Problemas}
+  \label{tab:registro}
+\end{table}
+
+\clearpage
+
+Coloquei como tópico adicional o estudo de problemas de teoria dos jogos, motivada pelos
+problema \cf{2292}{D}. O tema de o algoritmo de Mo e os algoritmos de complexidade $O(\sqrt{n})$ foi lido, mas não foi feito um resumo sobre.
+
+Como participei de poucos \textit{contests}, não tenho um histórico de \textit{rating}
+(a pontuação que o Codeforces atribui a cada competidor) que permita verificar
+numericamente se houve melhora. Qualitativamente, porém, percebi que me sentia cada vez
+mais seguro e capaz de resolver problemas mais difíceis, e que os padrões entre os
+problemas ficavam cada vez mais visíveis.
+
+Também vale ressaltar que os estudos dos temas seguido da resolução de problemas
+equilibrou bem o ciclo de aprendizagem: a teoria não foi deixada de lado, e a prática
+manteve a dinâmica instigante de resolver problemas concretos.
+
+\section{Conclusão}
+
+Para alguém que tinha pouco repertório na área de programação competitiva,
+os estudos realizados e, principalmente, os problemas que foram resolvidos foram muito significativos
+para o aprendizado - os problemas são muito úteis para fixar o conhecimento de forma prática e interessante.
+Como comentamos na introdução, senti, como esperado, uma melhora significativa para resolver problemas de programação competitiva (apesar que essa melhora não pode ser metrificada diretamente).
+
+Como próximos passos, pretendo estudar os tópicos do cronograma que não foram cobertos
+(a parte mais profunda de grafos: emparelhamentos, fluxos, probabilidade e matrizes) e participar de \textit{contests} com regularidade para poder definir um \textit{rating} e continuar acompanhando o aprendizado.
+
+\begin{thebibliography}{9}
+
+\bibitem[CODEFORCES(2026)]{codeforces}
+CODEFORCES. [\textit{S. l.}], 2026. Disponível em: \url{https://codeforces.com}.
+Acesso em: 29 nov. 2026.
+
+\bibitem[CORMEN et~al.(2022)]{clrs2022}
+CORMEN, Thomas H.; LEISERSON, Charles E.; RIVEST, Ronald L.; STEIN, Clifford.
+\textbf{Introduction to algorithms}. 4.~ed. Cambridge, MA: The MIT Press, 2022.
+1312~p. ISBN 978-0-262-04630-5.
+
+\bibitem[CORREA(2026)]{correa2026}
+CORREA, Gustavo de Sousa. \textbf{estudando\_para\_maratona}: estudando para maratonas
+de programação. [\textit{S. l.}]: GitHub, 2026. Disponível em:
+\url{https://github.com/mocno/estudando_para_maratona}. Acesso em: 29 nov. 2026.
+
+\bibitem[LAAKSONEN(2018)]{laaksonen2018}
+LAAKSONEN, Antti. \textbf{Competitive programmer's handbook}.
+[\textit{S. l.}: \textit{s. n.}], 2018. Disponível em:
+\url{https://cses.fi/book/book.pdf}. Acesso em: 30 ago. 2026.
+
+
+% VIDEO:
+% O vídeo deve ter duração entre 10 e 12 minutos. Você pode usar uma voz sintetizada ou não aparecer no vídeo, caso se sinta desconfortável. O vídeo deve ser entregue no formato .mp4 e ter resolução mínima de 720p. O vídeo é a apresentação do seu trabalho e servirá de exemplo aos próximos alunos da disciplina.
+%
+% O vídeo deverá descrever brevemente (duração entre 10 e 12 minutos) o contexto, o objetivo, o que foi feito, os resultados obtidos, uma discussão/reflexão dos resultados, uma conclusão e os próximos passos, caso haja. O vídeo será postado no canal do ApoioBCC no YouTube.
+%
+% https://forms.gle/GuvW3917CmMJaanCA.
+
+\end{document}
