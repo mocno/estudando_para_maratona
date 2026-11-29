@@ -1,0 +1,17 @@
+Focaremos nesse tópico em jogos de dois jogadores, como encontrar boas estratégias? aqui não vamos considerar elementos aleatório.
+Chamaremos de **estado de vitória** o momento do jogo que se jogado de forma ótima, o jogo está ganho, e chamamos de **estado de derrota** o momento em que se o oponente jogar de forma ótima, perdemos. Considere o seguinte problema: Temos $n$ palitos e podemos remover $m, m-1, \dots, 1$ palitos por turno, ganha o último a remover um palito.
+Chamaremos o estado 0 (0 palitos) de estado de derrota, os estados $k\in [m]$ são de vitória, mas o estado $m+1$ qualquer quantidade de palitos removidos, damos ao oponente uma posição de vitória, então o estado $m+1$ é  um estado de derrota, assim, se estamos em qualquer posição entre $m+2$ e $2m+1$ é um estado de vitória, pois podemos deixar o oponente em uma posição de derrota. De forma geral, podemos perceber que estamos em um estado de derrota se, e somente se, estamos em um estado múltiplo de $m+1$ e caso contrário estaremos em um estado de vitória.
+Podemos generalizar essa ideia para outras relações de estados. Vamos estudar o jogo nim:
+### Jogo nim
+um problema simples importante para teoria dos jogos. Começamos o jogo com $n$ conjuntos de palitos, em cada jogada podemos escolher qualquer um desses conjuntos e remover quantos palitos quisermos e ganha quem remover o último palito. Denotamos os estados desse jogo como $[x_1,x_2,\dots,x_n]$, onde $x_k$ representa quantos palitos há no $k$-ésimo conjunto de palitos.
+De forma muito parecida com o exemplo anterior, é claro que $[0,0,\dots,0]$ é um estado de derrota. Definimos a soma Nim como $s=x_1\oplus x_2 \oplus \dots \oplus x_n$. Note que se estamos no estado $[0,\dots,0]$, então $s=0$. Além disso toda vez que $s=0$ quando removemos qualquer quantidade de palitos de qualquer um dos conjuntos, vamos para um estado que $s\not =0$. E se estamos em um estado $s\not=0$, então ou só há um conjunto com palitos e estamos em um estado de vitória ou há um conjunto $k$ com  $x_k\oplus s<x_k$ e com o bit 1 na posição do bit 1 mais significativo de $s$, então podemos remover $x_k-x_k\oplus s$ palitos, ficando com $x_k=x_k\oplus s$ transformando $s$ em 0.
+Logo, $s=0\iff$ estamos em um estado de derrota.
+#### Generalização da estratégia do jogo nim
+Para generalizar a estrategia do jogo nim, precisamos estar em um jogo que:
+- há 2 jogadores;
+- se baseia em estados e os movimentos possíveis não dependem do turno;
+- um jogador perde quando não há mais movimentos;
+- vai acabar inevitavelmente;
+- os jogadores tem informação completa dos estados e os movimentos possíveis e não há elementos aleatórios no jogo.
+Calcularemos o número de Grundy que representa a quantidade de palitos no jogo nim. O número de Grundy é o jogo de estado $\text{mex}(\{g_1,g_2,\dots,g_n\})$, onde $g_1, g_2,\dots,g_n$ são os números de Grundy dos estados que podemos ir, e a função $\text{mex}$ retorna o menor não número não negativo que não está no conjunto, por exemplos, $\text{mex}(\{0, 1, 2, 5, 6\})=3$ e, por definição, $\text{mex}(\{\})=0$.
+Todos os estados de derrota tem número de Grundy igual a 0. Toda vez que estamos em um estado que podemos jogar o outro jogador para um estado 0, então o número de Grundy desse estado não é 0, por definição, então não estamos perdendo. E, por outro lado, se estamos jogando e todos os estados que podemos ir não há nenhum que vai para um estado de número de Grundy igual a 0, então estamos em um estado de número de Grundy igual a 0, então estamos em um estado de derrota.
